@@ -1,0 +1,36 @@
+
+git config --global user.name "rohitsharmauna"
+git config --global user.email "rs874866@gmail.com"
+
+git config --list
+
+then jhha humara project rhaga local usma git intilize krni hai 
+
+git init
+
+sari files ko track kerwan hai then cmd
+
+git add .
+
+agar singlt file track krni hai to git add test.html etc
+
+..............
+
+local git mai comit ker ho to 
+
+git commit -m "first track"
+.........................
+rename bracnh master to main
+
+git branch -M main
+
+.......................
+
+git remote add origin https://github.com/rohitsharmauna/devops.git
+
+git push -u origin main
+
+
+
+
+
